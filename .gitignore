@@ -1,0 +1,24 @@
+# Rust build artifacts
+/target/
+
+# Backup and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Optional local environment files
+.env
+.env.*
